@@ -1,0 +1,13 @@
+{
+    "livres": [
+        {
+            "isbn": "ISBN12345",
+            "titre": "prommation python",
+            "auteur": "Buur",
+            "categorie": "informatique",
+            "exemplaires": 5
+        }
+    ],
+    "adherents": [],
+    "emprunts": []
+}
