@@ -93,6 +93,8 @@ def modifier_livre():
                     val = int(nouveaux_ex)
                     if val >= 0:
                         livre["exemplaires"] = val
+                    else:
+                        print("Erreur : stock negatif interdit.")
                 except ValueError:
                     print("Nombre d'exemplaires ignoré (valeur invalide).")
 
