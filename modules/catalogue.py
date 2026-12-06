@@ -3,7 +3,9 @@ from stockage import charger_donnees, sauvegarder_donnees
 def ajouter_livre():
     donnees = charger_donnees()
     isbn = input("ISBN du livre : ").strip()
-    
+    if isbn == "":
+        print("Erreur : L'ISBN est obligatoir")
+        return
     for livre in donnees["livres"]:
         if livre["isbn"] == isbn:
             print("Erreur : Un livre avec cet ISBN existe déjà.")
@@ -12,7 +14,9 @@ def ajouter_livre():
     titre = input("Titre : ").strip()
     auteur = input("Auteur : ").strip()
     categorie = input("Catégorie : ").strip()
-    
+    if titre  == "" or auteur == "" or categorie == "":
+        print("Erreur : Le titre, l'auteur et la catégorie sont obligatoires")
+        return 
     try:
         exemplaires = int(input("Nombre d'exemplaires disponibles : "))
         if exemplaires < 0:
