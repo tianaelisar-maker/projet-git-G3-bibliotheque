@@ -1,4 +1,4 @@
-from modules.catalogue import menu_catalogue
+from module_a import menu_catalogue
 
 def menu_principal():
     while True:
