@@ -1,0 +1,28 @@
+{
+
+    "livres": [
+        {
+            "isbn": "978-2100",
+            "titre": "Algorithmes et Programmation Python",
+            "auteur": "Guido van Rossum",
+            "categorie": "Informatique",
+            "exemplaires": 4
+        },
+        {
+            "isbn": "978-2200",
+            "titre": "Bases de donnees relationnelles",
+            "auteur": "Edgar Codd",
+            "categorie": "Informatique",
+            "exemplaires": 2
+        },
+        {
+            "isbn": "978-2300",
+            "titre": "Analyse Mathematique L1",
+            "auteur": "Jean-Pierre Ramis",
+            "categorie": "Mathematiques",
+            "exemplaires": 0
+        }
+    ],
+    "adherents": [],
+    "emprunts": []
+}
