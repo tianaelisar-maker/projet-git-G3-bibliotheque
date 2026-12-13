@@ -133,6 +133,7 @@ def menu_emprunts():
         print("1. Enregistrer un emprunt")
         print("2. Enregistrer un retour")
         print("3. Lister les emprunts")
+        print("4. Détecter les emprunts en retard")
         print("0. Retour au menu principal")
 
         choix = input("Votre choix : ").strip()
@@ -143,6 +144,8 @@ def menu_emprunts():
             enregistrer_retour()
         elif choix == "3":
             lister_emprunts()
+        elif choix == "4":
+            detecter_retards()
         elif choix == "0":
             break
         else:
@@ -175,3 +178,4 @@ def detecter_retards():
 
     if not retard_trouve:
         print("Aucun emprunt en retard.")
+    
