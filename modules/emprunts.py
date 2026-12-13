@@ -178,4 +178,3 @@ def detecter_retards():
 
     if not retard_trouve:
         print("Aucun emprunt en retard.")
-    
