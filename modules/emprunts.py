@@ -147,3 +147,31 @@ def menu_emprunts():
             break
         else:
             print("Choix invalide.")
+def detecter_retards():
+    donnees = charger_donnees()
+    aujourd_hui = date.today()
+
+    retard_trouve = False
+
+    for emprunt in donnees["emprunts"]:
+
+        if emprunt["date_retour_effective"] is None:
+
+            date_prevue = date.fromisoformat(
+                emprunt["date_retour_prevue"]
+            )
+
+            retard = (aujourd_hui - date_prevue).days
+
+            if retard > 0:
+                retard_trouve = True
+                penalite = retard * PENALITE_PAR_JOUR
+
+                print("----------------------------")
+                print(f"ID emprunt : {emprunt['id']}")
+                print(f"ISBN : {emprunt['isbn']}")
+                print(f"Retard : {retard} jour(s)")
+                print(f"Pénalité : {penalite} Ar")
+
+    if not retard_trouve:
+        print("Aucun emprunt en retard.")
