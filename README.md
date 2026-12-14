@@ -53,3 +53,17 @@ projet-git-G3-bibliotheque/
 Le projet est réalisé en équipe à l'aide de Git et GitHub.
 
 Chaque membre travaille sur une branche dédiée à ses responsabilités. Les modifications sont proposées à travers des Pull Requests.
+# Gestion de Bibliothèque Universitaire (Groupe 3)
+
+Application console en Python pour gérer le catalogue de livres, les adhérents et les emprunts d'une bibliothèque.
+
+## Structure du projet
+- `src/main.py` : Menu principal de l'application
+- `src/module_a.py` : Gestion du catalogue de livres (Membre A)
+- `src/stockage.py` : Sauvegarde et chargement des données JSON
+- `data/bibliotheque.json` : Base de données locale
+
+## Lancement
+```bash
+python src/main.py
+```
