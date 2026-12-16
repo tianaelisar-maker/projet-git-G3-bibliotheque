@@ -1,5 +1,4 @@
 {
-
     "livres": [
         {
             "isbn": "978-2100",
@@ -23,6 +22,12 @@
             "exemplaires": 0
         }
     ],
-    "adherents": [],
+    "adherents": [
+        {
+            "matricule": "001",
+            "nom": "Andry",
+            "filiere": "INFO"
+        }
+    ],
     "emprunts": []
 }
