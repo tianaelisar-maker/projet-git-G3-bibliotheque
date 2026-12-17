@@ -22,12 +22,6 @@
             "exemplaires": 0
         }
     ],
-    "adherents": [
-        {
-            "matricule": "001",
-            "nom": "Andry",
-            "filiere": "INFO"
-        }
-    ],
+    "adherents": [],
     "emprunts": []
 }

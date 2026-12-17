@@ -7,6 +7,10 @@ def trouver_adherent(donnees, matricule):
             return adherent
     return None
 
+def emprunts_en_cours(donnees, matricule):
+    return [e for e in donnees["emprunts"]
+        if e["matricule"] == matricule and not e.get("date_retour")]
+
 def inscrire_adherent():
     donnees = charger_donnees()
     matricule = input("Matricule : ").strip()
@@ -40,12 +44,27 @@ def modifier_adherent():
     sauvegarder_donnees(donnees)
     print("Adhérent mis à jour.")
 
+def supprimer_adherent():
+    donnees = charger_donnees()
+    matricule = input("Matricule : ").strip()
+    adherent = trouver_adherent(donnees, matricule)
+    if not adherent:
+        print("Adhérent introuvable.")
+    elif emprunts_en_cours(donnees, matricule):
+        print("Suppression refusée : des livres ne sont pas rendus.")
+    elif input(f"Supprimer '{adherent['nom']}' ? (o/n) : ").strip().lower() == "o":
+        donnees["adherents"].remove(adherent)
+        sauvegarder_donnees(donnees)
+        print("Adhérent supprimé.")
+
+
 def menu_adherents():
-    actions = {"1": inscrire_adherent, "2": modifier_adherent}
+    actions = {"1": inscrire_adherent, "2": modifier_adherent, "3": supprimer_adherent}
     while True:
         print("\n=== MODULE B : GESTION DES ADHÉRENTS ===")
         print("1. Inscrire un adhérent")
         print("2. Modifier un adhérent")
+        print("3. Supprimer un adhérent")
         print("0. Retour au menu principal")
         choix = input("Choix : ").strip()
         if choix == "0":
@@ -54,3 +73,4 @@ def menu_adherents():
             actions[choix]()
         else:
             print("Option invalide.")
+            
