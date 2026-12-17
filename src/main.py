@@ -1,4 +1,5 @@
 from module_a import menu_catalogue
+from module_b import menu_adherents
 
 def menu_principal():
     while True:
@@ -14,7 +15,7 @@ def menu_principal():
         if choix == "1":
             menu_catalogue()
         elif choix == "2":
-            print("Module B en cours d'intégration...")
+           menu_adherents()
         elif choix == "3":
             print("Module C en cours d'intégration...")
         elif choix == "0":
